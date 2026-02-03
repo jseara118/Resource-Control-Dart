@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "13959398988",
+    "project_id": "resource-control-b1d1c",
+    "storage_bucket": "resource-control-b1d1c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13959398988:android:1ae9273d1998d396c616e9",
+        "android_client_info": {
+          "package_name": "com.mycompany.proyectogrupo2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbW7X_NWsjWqzIAhcxLGtFveuuX0b2OOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
