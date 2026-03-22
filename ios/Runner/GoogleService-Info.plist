@@ -2,18 +2,24 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>CLIENT_ID</key>
+	<string>911871072356-gf0t8m3u2cp19q62g5hl4ujd3jjsgutb.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.911871072356-gf0t8m3u2cp19q62g5hl4ujd3jjsgutb</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>911871072356-dougehlktlo7gbucisutee4vngpj1dnv.apps.googleusercontent.com</string>
 	<key>API_KEY</key>
-	<string>AIzaSyCTdH7sXP4RVfM3tU7G-MX2bnDzAQQRHuQ</string>
+	<string>AIzaSyDXvIIeuNEpZQTsKiTiyKNEJ7OVKuqb3Ss</string>
 	<key>GCM_SENDER_ID</key>
-	<string>13959398988</string>
+	<string>911871072356</string>
 	<key>PLIST_VERSION</key>
 	<string>1</string>
 	<key>BUNDLE_ID</key>
-	<string>com.mycompany.proyectogrupo2</string>
+	<string>com.grupo2.proyectogrupo2</string>
 	<key>PROJECT_ID</key>
-	<string>resource-control-b1d1c</string>
+	<string>proyecto-grupo-2-3b81f</string>
 	<key>STORAGE_BUCKET</key>
-	<string>resource-control-b1d1c.firebasestorage.app</string>
+	<string>proyecto-grupo-2-3b81f.firebasestorage.app</string>
 	<key>IS_ADS_ENABLED</key>
 	<false></false>
 	<key>IS_ANALYTICS_ENABLED</key>
@@ -25,6 +31,6 @@
 	<key>IS_SIGNIN_ENABLED</key>
 	<true></true>
 	<key>GOOGLE_APP_ID</key>
-	<string>1:13959398988:ios:2788d024f6a0d309c616e9</string>
+	<string>1:911871072356:ios:f64d16eaeceaa15805e771</string>
 </dict>
 </plist>

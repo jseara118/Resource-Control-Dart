@@ -1,9 +1,9 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import '/index.dart';
-import 'log_out_widget.dart' show LogOutWidget;
+import 'dashboard_de_capacidad_widget.dart' show DashboardDeCapacidadWidget;
 import 'package:flutter/material.dart';
 
-class LogOutModel extends FlutterFlowModel<LogOutWidget> {
+class DashboardDeCapacidadModel
+    extends FlutterFlowModel<DashboardDeCapacidadWidget> {
   @override
   void initState(BuildContext context) {}
 

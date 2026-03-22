@@ -4,6 +4,10 @@ import 'role_manage_widget.dart' show RoleManageWidget;
 import 'package:flutter/material.dart';
 
 class RoleManageModel extends FlutterFlowModel<RoleManageWidget> {
+  ///  Local state fields for this page.
+
+  DocumentReference? userList;
+
   ///  State fields for stateful widgets in this page.
 
   // State field(s) for DropDown widget.

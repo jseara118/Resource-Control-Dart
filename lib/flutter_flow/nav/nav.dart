@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import '/backend/backend.dart';
 
 import '/auth/base_auth_user_provider.dart';
 
@@ -76,25 +77,15 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
       refreshListenable: appStateNotifier,
       navigatorKey: appNavigatorKey,
       errorBuilder: (context, state) => appStateNotifier.loggedIn
-          ? HomePageCustomWidget()
+          ? HomePageMainWidget()
           : InicioSesionWidget(),
       routes: [
         FFRoute(
           name: '_initialize',
           path: '/',
           builder: (context, _) => appStateNotifier.loggedIn
-              ? HomePageCustomWidget()
+              ? HomePageMainWidget()
               : InicioSesionWidget(),
-        ),
-        FFRoute(
-          name: InicioSesionWidget.routeName,
-          path: InicioSesionWidget.routePath,
-          builder: (context, params) => InicioSesionWidget(),
-        ),
-        FFRoute(
-          name: LogOutWidget.routeName,
-          path: LogOutWidget.routePath,
-          builder: (context, params) => LogOutWidget(),
         ),
         FFRoute(
           name: UsersWidget.routeName,
@@ -107,14 +98,62 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
           builder: (context, params) => RoleManageWidget(),
         ),
         FFRoute(
-          name: HomePageCustomWidget.routeName,
-          path: HomePageCustomWidget.routePath,
-          builder: (context, params) => HomePageCustomWidget(),
+          name: HomePageMainWidget.routeName,
+          path: HomePageMainWidget.routePath,
+          builder: (context, params) => HomePageMainWidget(),
         ),
         FFRoute(
-          name: EditarRecursosWidget.routeName,
-          path: EditarRecursosWidget.routePath,
-          builder: (context, params) => EditarRecursosWidget(),
+          name: InicioSesionWidget.routeName,
+          path: InicioSesionWidget.routePath,
+          builder: (context, params) => InicioSesionWidget(),
+        ),
+        FFRoute(
+          name: VisualizarCapacidadRecursoWidget.routeName,
+          path: VisualizarCapacidadRecursoWidget.routePath,
+          builder: (context, params) => VisualizarCapacidadRecursoWidget(),
+        ),
+        FFRoute(
+          name: CrearProyectoWidget.routeName,
+          path: CrearProyectoWidget.routePath,
+          builder: (context, params) => CrearProyectoWidget(),
+        ),
+        FFRoute(
+          name: AsignarRecursoWidget.routeName,
+          path: AsignarRecursoWidget.routePath,
+          builder: (context, params) => AsignarRecursoWidget(),
+        ),
+        FFRoute(
+          name: DashboardDeCapacidadWidget.routeName,
+          path: DashboardDeCapacidadWidget.routePath,
+          builder: (context, params) => DashboardDeCapacidadWidget(),
+        ),
+        FFRoute(
+          name: DocumentosWidget.routeName,
+          path: DocumentosWidget.routePath,
+          builder: (context, params) => DocumentosWidget(),
+        ),
+        FFRoute(
+          name: AdjuntarDocumentosWidget.routeName,
+          path: AdjuntarDocumentosWidget.routePath,
+          builder: (context, params) => AdjuntarDocumentosWidget(),
+        ),
+        FFRoute(
+          name: ErrorAsignacionRecursoWidget.routeName,
+          path: ErrorAsignacionRecursoWidget.routePath,
+          builder: (context, params) => ErrorAsignacionRecursoWidget(),
+        ),
+        FFRoute(
+          name: EditProjectWidget.routeName,
+          path: EditProjectWidget.routePath,
+          asyncParams: {
+            'eleccionUser': getDoc(['proyectos'], ProyectosRecord.fromSnapshot),
+          },
+          builder: (context, params) => EditProjectWidget(
+            eleccionUser: params.getParam(
+              'eleccionUser',
+              ParamType.Document,
+            ),
+          ),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );
@@ -233,6 +272,7 @@ class FFParameters {
     String paramName,
     ParamType type, {
     bool isList = false,
+    List<String>? collectionNamePath,
   }) {
     if (futureParamValues.containsKey(paramName)) {
       return futureParamValues[paramName];
@@ -250,6 +290,7 @@ class FFParameters {
       param,
       type,
       isList,
+      collectionNamePath: collectionNamePath,
     );
   }
 }
@@ -314,6 +355,7 @@ class FFRoute {
           return transitionInfo.hasTransition
               ? CustomTransitionPage(
                   key: state.pageKey,
+                  name: state.name,
                   child: child,
                   transitionDuration: transitionInfo.duration,
                   transitionsBuilder:
@@ -331,7 +373,8 @@ class FFRoute {
                     child,
                   ),
                 )
-              : MaterialPage(key: state.pageKey, child: child);
+              : MaterialPage(
+                  key: state.pageKey, name: state.name, child: child);
         },
         routes: routes,
       );

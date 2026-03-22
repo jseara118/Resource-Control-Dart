@@ -1,8 +1,8 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'editar_recursos_widget.dart' show EditarRecursosWidget;
+import 'users_widget.dart' show UsersWidget;
 import 'package:flutter/material.dart';
 
-class EditarRecursosModel extends FlutterFlowModel<EditarRecursosWidget> {
+class UsersModel extends FlutterFlowModel<UsersWidget> {
   @override
   void initState(BuildContext context) {}
 

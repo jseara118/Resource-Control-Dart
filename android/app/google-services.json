@@ -1,26 +1,51 @@
 {
   "project_info": {
-    "project_number": "13959398988",
-    "project_id": "resource-control-b1d1c",
-    "storage_bucket": "resource-control-b1d1c.firebasestorage.app"
+    "project_number": "911871072356",
+    "project_id": "proyecto-grupo-2-3b81f",
+    "storage_bucket": "proyecto-grupo-2-3b81f.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:13959398988:android:1ae9273d1998d396c616e9",
+        "mobilesdk_app_id": "1:911871072356:android:3cf5e476cce3d81e05e771",
         "android_client_info": {
-          "package_name": "com.mycompany.proyectogrupo2"
+          "package_name": "com.grupo2.proyectogrupo2"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "911871072356-dougehlktlo7gbucisutee4vngpj1dnv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.grupo2.proyectogrupo2",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "911871072356-1fi2liiiujsel9st93nu8oi27tmlf4b6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
-          "current_key": "AIzaSyCbW7X_NWsjWqzIAhcxLGtFveuuX0b2OOY"
+          "current_key": "AIzaSyDTFgyNctutxo8hhO-s4FAzpE0SxfsUO5w"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "911871072356-1fi2liiiujsel9st93nu8oi27tmlf4b6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "911871072356-gf0t8m3u2cp19q62g5hl4ujd3jjsgutb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.grupo2.proyectogrupo2"
+              }
+            }
+          ]
         }
       }
     }

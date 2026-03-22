@@ -28,7 +28,7 @@
             <string>Editor</string>
             <key>CFBundleURLSchemes</key>
             <array>
-                <!--FF_REVERSED_CLIENT_ID-->
+                <string>com.googleusercontent.apps.911871072356-gf0t8m3u2cp19q62g5hl4ujd3jjsgutb</string>
                 
             </array>
         </dict>

@@ -5,13 +5,13 @@ Future initFirebase() async {
   if (kIsWeb) {
     await Firebase.initializeApp(
         options: FirebaseOptions(
-            apiKey: "AIzaSyDD0O4dMOU-7BUwUCbAsirNkZ8myzeEm18",
-            authDomain: "resource-control-b1d1c.firebaseapp.com",
-            projectId: "resource-control-b1d1c",
-            storageBucket: "resource-control-b1d1c.firebasestorage.app",
-            messagingSenderId: "13959398988",
-            appId: "1:13959398988:web:ced300bf67abd71dc616e9",
-            measurementId: "G-S3G7CQH0BF"));
+            apiKey: "AIzaSyCnn-IbJuCg76K6rIemR5OxZgIjJj2M33I",
+            authDomain: "proyecto-grupo-2-3b81f.firebaseapp.com",
+            projectId: "proyecto-grupo-2-3b81f",
+            storageBucket: "proyecto-grupo-2-3b81f.firebasestorage.app",
+            messagingSenderId: "911871072356",
+            appId: "1:911871072356:web:8faf0db1eb6980d405e771",
+            measurementId: "G-SK0GWPW34S"));
   } else {
     await Firebase.initializeApp();
   }

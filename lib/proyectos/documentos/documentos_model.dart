@@ -1,8 +1,9 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'home_page_custom_widget.dart' show HomePageCustomWidget;
+import '/index.dart';
+import 'documentos_widget.dart' show DocumentosWidget;
 import 'package:flutter/material.dart';
 
-class HomePageCustomModel extends FlutterFlowModel<HomePageCustomWidget> {
+class DocumentosModel extends FlutterFlowModel<DocumentosWidget> {
   @override
   void initState(BuildContext context) {}
 
